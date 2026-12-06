@@ -1,4 +1,10 @@
-# 第十四讲初稿校对：仅记录有歧义的识别更正，常规去重、标点、人称修正不记。
+# 第十四讲校对及讲义复查：仅记录有歧义的识别更正，常规去重、标点、人称修正不记。
+# 复查：https://jyywiki.cn/GSE/2026/lect14.md
+# 投影片：https://jyywiki.cn/GSE/2026/slides14.html
+# 一手资料核验：
+# https://hexagonmath.org/2611.00954v1
+# https://scholarlycommons.pacific.edu/euler-works/72/
+# https://itbanana.com/demos/fable-52/fps.html
 
 [[pf]]
 src = "然后你会引入一个呃一或者一"
@@ -70,9 +76,10 @@ src = "他用人和鸡共同的方式来呃对吧"
 dst = "它用人和机共同的方式"
 ts = "00:05:04.030 --> 00:05:08.070"
 
+# 对照讲义及投影片第 4 页核实人名为 Levent Alpöge。
 [[pf]]
 src = "就就有一种呃LEVT也在"
-dst = "莱万特也在"
+dst = "Levent 也在"
 ts = "00:05:23.060 --> 00:05:25.600"
 
 [[pf]]
@@ -95,9 +102,10 @@ src = "欧拉试图去用这样的一个密集数"
 dst = "欧拉试图用这样一个幂级数"
 ts = "00:05:49.320 --> 00:05:52.570"
 
+# 对照投影片第 2 页嵌入的欧拉论文英译 PDF 标题核实。
 [[pf]]
 src = "seal remarks on呃 Infinite series is"
-dst = "Remarks on Infinite Series"
+dst = "Several Remarks on Infinite Series"
 ts = "00:06:04.300 --> 00:06:08.230"
 
 [[pf]]
@@ -115,9 +123,10 @@ src = "然后你看这基本上就是ELELEMENTARY"
 dst = "你看这基本上就是 elementary"
 ts = "00:06:24.399 --> 00:06:25.719"
 
+# 对照讲义及投影片第 4 页核实人名为 Levent Alpöge。
 [[pf]]
 src = "LE呃 LEVLAVENT是一个prom大师"
-dst = "莱万特是一个 prompt 大师"
+dst = "Levent 是一个 prompt 大师"
 ts = "00:07:17.670 --> 00:07:21.120"
 
 [[pf]]
@@ -135,9 +144,10 @@ src = "找到了一个AOBIAN的的反例"
 dst = "找到了一个 Jacobian 的反例"
 ts = "00:07:52.439 --> 00:07:54.420"
 
+# 对照讲义及投影片第 4 页核实人名为 Levent Alpöge；讲者口述月份（10 月份）予以保留。
 [[pf]]
 src = "然后呃10月份他的这个NAVRSOX的反例 也和也和也和这个这个levity有关"
-dst = "然后 10 月份的 Navier-Stokes 的反例也和莱万特有关"
+dst = "然后 10 月份的 Navier-Stokes 的反例也和 Levent 有关"
 ts = "00:08:07.450 --> 00:08:16.429"
 
 [[pf]]
@@ -145,9 +155,10 @@ src = "然后包括就其实ENTROPIC和OpenAI"
 dst = "其实 Anthropic 和 OpenAI"
 ts = "00:09:21.900 --> 00:09:24.160"
 
+# 对照讲义及投影片第 4 页核实人名为 Levent Alpöge。
 [[pf]]
 src = "entropy它背后是有lava这样的这个魔法大师"
-dst = "Anthropic 背后有莱万特这样的魔法大师"
+dst = "Anthropic 背后有 Levent 这样的魔法大师"
 ts = "00:09:25.080 --> 00:09:28.559"
 
 [[pf]]
@@ -195,6 +206,12 @@ src = "你就一直跟他说"
 dst = "我就一直跟大家说"
 ts = "00:13:16.460 --> 00:13:17.560"
 
+# 对照 VP ≠ VNP 原论文摘要（https://hexagonmath.org/2611.00954v1）核实下界公式。
+[[pf]]
+src = "比如说他这里面是一个M的log M的c log m的13次方"
+dst = "比如说它这里面是一个 $m^{c (\\log m)^{1/3}}$"
+ts = "00:13:58.520 --> 00:14:03.350"
+
 [[pf]]
 src = "这DETERMIN对呃"
 dst = "determinant"
@@ -204,6 +221,12 @@ ts = "00:14:15.239 --> 00:14:18.679"
 src = "二的西塔啊"
 dst = "$2^{\\Theta(n)}$"
 ts = "00:14:55.120 --> 00:14:56.660"
+
+# 对照 VP ≠ VNP 原论文摘要（https://hexagonmath.org/2611.00954v1）核实指数为 1/3。
+[[pf]]
+src = "是一个M的log m的333分之一"
+dst = "是一个 $m^{(\\log m)^{1/3}}$"
+ts = "00:15:13.060 --> 00:15:15.500"
 
 [[pf]]
 src = "说说在这web coding时代是什么"
@@ -265,6 +288,12 @@ src = "因为因为我们用的是gradient design"
 dst = "因为我们用的是 gradient descent"
 ts = "00:23:34.550 --> 00:23:36.990"
 
+# 对照讲义及投影片第 4 页统一为 Levent。
+[[pf]]
+src = "比如说莱万特那种对prompt的品味"
+dst = "比如说 Levent 那种对 prompt 的品味"
+ts = "00:24:35.640 --> 00:24:37.780"
+
 [[pf]]
 src = "然后再让AI去去各种举ROOUT"
 dst = "然后再让 AI 去各种做 rollout"
@@ -314,6 +343,12 @@ ts = "00:30:17.599 --> 00:30:21.130"
 src = "然后如果你直接给一个problem说"
 dst = "然后如果你直接给一个 prompt 说"
 ts = "00:30:29.990 --> 00:30:31.410"
+
+# 对照投影片第 9 页演示链接（itbanana.com/demos/fable-52/fps.html）及 Anthropic Fable 5.2 核实。
+[[pf]]
+src = "啊这是一个呃飞豹5.2作品"
+dst = "啊，这是一个 Fable 5.2 作品"
+ts = "00:31:46.460 --> 00:31:49.300"
 
 [[pf]]
 src = "对着好的这个"
@@ -385,6 +420,12 @@ src = "名字就叫rust we0.173.0 阿尔法点四"
 dst = "名字就叫 `rust-v0.173.0-alpha.4`"
 ts = "00:40:19.000 --> 00:40:23.249"
 
+# 对照投影片第 13 页（供验证签名的 .sigstore 文件）核实。
+[[pf]]
+src = "然后还有提供签名验证的点signature"
+dst = "然后还提供签名验证的 `.sigstore`"
+ts = "00:41:01.440 --> 00:41:04.520"
+
 [[pf]]
 src = "杀完sum对吧"
 dst = "`sha1sum` 对吧"
@@ -415,6 +456,7 @@ src = "那比如说像我这个是DEBAND系统或者 onto的系统"
 dst = "那像我这个是 Debian 系统或者 Ubuntu 的系统"
 ts = "00:42:53.240 --> 00:42:55.760"
 
+# 对照投影片第 9 页演示链接及 Anthropic Fable 5.2 发布资料核实。
 [[pf]]
 src = "比如说他刚才玩了你的那个web coding 用cloud fable web coding出来的这个呃游戏"
 dst = "比如说他刚才玩了你的那个 vibe coding——用 Claude Fable vibe coding 出来的这个游戏"
@@ -429,6 +471,12 @@ ts = "00:44:47.520 --> 00:44:49.220"
 src = "右边是这个abs y好呃"
 dst = "右边是 ABXY"
 ts = "00:46:57.540 --> 00:47:00.480"
+
+# 对照投影片第 14 页（“到这时候，屎山就扶不起来了”）核实。
+[[pf]]
+src = "你你事成就就扶不起来了"
+dst = "你屎山就扶不起来了"
+ts = "00:47:18.500 --> 00:47:20.380"
 
 [[pf]]
 src = "clock code真的太牛逼了"
@@ -605,9 +653,10 @@ src = "你就证明了这个SPECTC是对的"
 dst = "你就证明了这个 spec 是对的"
 ts = "01:02:09.910 --> 01:02:11.350"
 
+# 对照投影片第 13、19 页（196 个 assets / 1,000 个 Asset）核实。
 [[pf]]
 src = "我可以发布一一千个100个1000个IS"
-dst = "我可以发布 100 个、1000 个 release"
+dst = "我可以发布 100 个、1000 个 asset"
 ts = "01:02:14.989 --> 01:02:18.890"
 
 [[pf]]
