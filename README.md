@@ -38,7 +38,7 @@
 
 - `release` 供阅读，`tasks` 作为 Agent 工作记录。后续所有勘正都将于 `release/{lec-name}/README.md` 上进行
 - 原始字幕按课程在 `tasks` 目录本地归档，不纳入版本控制。
-- 使用 GPT-5.6 Sol 整理
+- 使用 GPT-5.6 Sol / Gemini 4 Neon 整理
 - 本人与 NJU 无任何关联
 
 # 许可与署名
