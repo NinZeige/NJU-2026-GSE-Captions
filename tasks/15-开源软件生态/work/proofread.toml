@@ -1,0 +1,1301 @@
+# 第十五讲初稿校对：仅记录有歧义的识别更正，常规去重、标点、人称修正不记。
+
+[[pf]]
+src = "我觉得就entropy的"
+dst = "我觉得就 Anthropic 的"
+ts = "00:00:18.030 --> 00:00:19.690"
+
+[[pf]]
+src = "我可以在多项式实践里面factor啦"
+dst = "我可以在多项式时间里面 factor 啦"
+ts = "00:00:28.020 --> 00:00:29.940"
+
+[[pf]]
+src = "联系统假设"
+dst = "连续统假设"
+ts = "00:00:32.890 --> 00:00:38.159"
+
+[[pf]]
+src = "皮亚诺算数"
+dst = "皮亚诺算术"
+ts = "00:00:40.559 --> 00:00:43.079"
+
+[[pf]]
+src = "commerr science"
+dst = "computer science"
+ts = "00:01:37.940 --> 00:01:40.880"
+
+[[pf]]
+src = "white lab"
+dst = "wet lab"
+ts = "00:01:44.720 --> 00:01:47.080"
+
+[[pf]]
+src = "这个PTM的这个multimedia extension"
+dst = "Pentium 的 Multimedia Extension"
+ts = "00:02:24.090 --> 00:02:27.480"
+
+[[pf]]
+src = "DOBE的正版软件"
+dst = "Adobe 的正版软件"
+ts = "00:02:56.580 --> 00:02:58.500"
+
+[[pf]]
+src = "这个倒比卖黑心商人卖多少钱"
+dst = "Adobe 这个黑心商人卖多少钱"
+ts = "00:03:10.250 --> 00:03:13.770"
+
+[[pf]]
+src = "我我让AIH帮我搜了一个新闻"
+dst = "我让 AI Agent 帮我搜了一个新闻"
+ts = "00:03:42.700 --> 00:03:45.000"
+
+[[pf]]
+src = "现在这个DOBY你们知道呃 比如说我自己用这个DOBE呃"
+dst = "现在 Adobe 你们知道，比如说我自己用这个 Adobe"
+ts = "00:05:13.770 --> 00:05:18.179"
+
+[[pf]]
+src = "所以光盘卖给你"
+dst = "随光盘卖给你"
+ts = "00:07:06.069 --> 00:07:07.570"
+
+[[pf]]
+src = "就就允许你年终他也没有更多的校验"
+dst = "它就允许你安装，也没有更多的校验"
+ts = "00:07:25.149 --> 00:07:27.329"
+
+[[pf]]
+src = "比如说啊open cloud 然后open cod出来以后 马上就有现象级的 中国的腾讯的cloud对吧"
+dst = "比如说 OpenClaw，OpenClaw 出来以后，马上就有现象级的、中国的腾讯的 Claw"
+ts = "00:08:05.260 --> 00:08:10.950"
+
+[[pf]]
+src = "比如GBT呃出来以后"
+dst = "比如 GPT 出来以后"
+ts = "00:08:10.950 --> 00:08:14.500"
+
+[[pf]]
+src = "让我A证的帮我"
+dst = "让我 Agent 帮我"
+ts = "00:08:21.370 --> 00:08:24.130"
+
+[[pf]]
+src = "创造了这个ALTA上的basic"
+dst = "创造了 Altair 上的 BASIC"
+ts = "00:08:49.510 --> 00:08:52.470"
+
+[[pf]]
+src = "但biggest那个是传奇程序员"
+dst = "Bill Gates 是传奇程序员"
+ts = "00:08:58.900 --> 00:09:00.720"
+
+[[pf]]
+src = "阿尔泰尔8800的模拟器"
+dst = "Altair 8800 的模拟器"
+ts = "00:09:06.590 --> 00:09:09.130"
+
+[[pf]]
+src = "然后那个NEMU上就自己先写一个AMU 然后在NAMU上开发一些软件"
+dst = "自己先写一个 NEMU，然后在 NEMU 上开发一些软件"
+ts = "00:09:17.940 --> 00:09:22.280"
+
+[[pf]]
+src = "带着那个纸袋"
+dst = "带着那个纸带"
+ts = "00:09:22.280 --> 00:09:26.150"
+
+[[pf]]
+src = "第一台原型机上就把basic启动 希望起来"
+dst = "第一台原型机上就把 BASIC 启动起来了"
+ts = "00:09:31.870 --> 00:09:34.260"
+
+[[pf]]
+src = "你们这些HOBBIST"
+dst = "你们这些 hobbyists"
+ts = "00:09:36.820 --> 00:09:38.700"
+
+[[pf]]
+src = "RICHARDSALMAN"
+dst = "Richard Stallman"
+ts = "00:12:16.610 --> 00:12:19.350"
+
+[[pf]]
+src = "Good nogood ne"
+dst = "GNU"
+ts = "00:12:31.550 --> 00:12:32.870"
+
+[[pf]]
+src = "gnoe project"
+dst = "GNU Project"
+ts = "00:12:51.570 --> 00:12:55.710"
+
+[[pf]]
+src = "我这也台矛头嗯糟糕"
+dst = "我这也 time out，糟糕"
+ts = "00:13:13.130 --> 00:13:17.110"
+
+[[pf]]
+src = "这是一个左递归格new 这叫比如说格NE有LINUX叫GCC对吧"
+dst = "这是一个左递归：GNU，比如说 GNU/Linux，还有 GCC"
+ts = "00:13:29.400 --> 00:13:35.650"
+
+[[pf]]
+src = "可能有compiler collection 不是gnoc compiler"
+dst = "GNU Compiler Collection，不是 GNU C Compiler"
+ts = "00:13:35.650 --> 00:13:39.869"
+
+[[pf]]
+src = "就gannee is not unix 然后格努is not unix 它又展开了 又变成gnee is not using is not unix 然后就无穷多个这个这个呃is not 那not tx"
+dst = "就是 GNU is Not Unix，然后 GNU is Not Unix 它又展开了，又变成 GNU is Not Unix is Not Unix，就无穷多个 is Not Unix"
+ts = "00:13:43.389 --> 00:13:55.540"
+
+[[pf]]
+src = "MIT的这个CICALL"
+dst = "MIT 的 CSAIL"
+ts = "00:14:03.390 --> 00:14:06.530"
+
+[[pf]]
+src = "在这个ACADEMI啊"
+dst = "在 academia"
+ts = "00:14:32.030 --> 00:14:34.200"
+
+[[pf]]
+src = "在这个REACADEMIA"
+dst = "在 academia"
+ts = "00:14:41.620 --> 00:14:43.860"
+
+[[pf]]
+src = "就和BG不一样的"
+dst = "就和 Bill Gates 不一样的"
+ts = "00:14:53.120 --> 00:14:56.600"
+
+[[pf]]
+src = "这个copy life"
+dst = "这个 copyleft"
+ts = "00:15:39.470 --> 00:15:41.150"
+
+[[pf]]
+src = "他们遵循的理念是呃copyright对吧"
+dst = "他们遵循的理念是 copyleft"
+ts = "00:16:06.220 --> 00:16:10.490"
+
+[[pf]]
+src = "病毒式的呃 copyright"
+dst = "病毒式的 copyleft"
+ts = "00:16:18.330 --> 00:16:23.080"
+
+[[pf]]
+src = "它就是GPI的"
+dst = "它就是 GPL 的"
+ts = "00:17:02.740 --> 00:17:03.580"
+
+[[pf]]
+src = "格斗是格斗是从工具链做起的"
+dst = "GNU 是从工具链做起的"
+ts = "00:17:40.080 --> 00:17:43.280"
+
+[[pf]]
+src = "imax GCC g DB make啊 BEN啊"
+dst = "Emacs、GCC、GDB、Make、Binutils"
+ts = "00:17:43.280 --> 00:17:47.789"
+
+[[pf]]
+src = "这个生态的啊技术"
+dst = "这个生态的基础"
+ts = "00:17:49.229 --> 00:17:52.909"
+
+[[pf]]
+src = "Mac的微内核"
+dst = "Mach 的微内核"
+ts = "00:17:58.720 --> 00:18:01.880"
+
+[[pf]]
+src = "LINUX啊第一次写了那个LINUX内核"
+dst = "Linus 第一次写了那个 Linux 内核"
+ts = "00:18:32.030 --> 00:18:36.630"
+
+[[pf]]
+src = "这是LINUX在91年10月10号的时候写的"
+dst = "这是 Linus 在 91 年 10 月 10 号的时候写的"
+ts = "00:18:52.460 --> 00:18:56.120"
+
+[[pf]]
+src = "for samalio at uh Coming with four source code"
+dst = "for 386-AT, coming with full source code"
+ts = "00:18:59.190 --> 00:19:06.130"
+
+[[pf]]
+src = "Computer Sign students"
+dst = "computer science students"
+ts = "00:19:10.170 --> 00:19:14.320"
+
+[[pf]]
+src = "希望大家能够引出"
+dst = "希望大家能够 enjoy"
+ts = "00:19:15.020 --> 00:19:19.240"
+
+[[pf]]
+src = "在matter上其实有一些了"
+dst = "在 market 上确实有一些了"
+ts = "00:19:24.850 --> 00:19:27.510"
+
+[[pf]]
+src = "your your fact"
+dst = "you're fucked"
+ts = "00:19:32.040 --> 00:19:34.900"
+
+[[pf]]
+src = "BSE386太贵"
+dst = "BSD/386 太贵"
+ts = "00:19:44.679 --> 00:19:46.779"
+
+[[pf]]
+src = "然后这个LINUX呃 他的他跟LINUX跟tandy mom的理念也也也不和"
+dst = "然后 Minix，Linus 跟 Tanenbaum 的理念也不合"
+ts = "00:19:46.779 --> 00:19:52.640"
+
+[[pf]]
+src = "GNE的这个heard will be free"
+dst = "GNU 的 Hurd will be free"
+ts = "00:19:52.640 --> 00:19:55.730"
+
+[[pf]]
+src = "不像LINUX 它呃MINUX它也有呃安利的考虑 安利还是希望"
+dst = "不像 Minix，Minix 也有 Andy 的考虑。Andy 还是希望"
+ts = "00:20:15.489 --> 00:20:24.040"
+
+[[pf]]
+src = "ANDY写那个LINUX的时候"
+dst = "Andy 写那个 Minix 的时候"
+ts = "00:20:33.310 --> 00:20:34.890"
+
+[[pf]]
+src = "LINUX是真的想要做一个 所有人用的操作系统 所以它成了啊最终的要操系统"
+dst = "Linus 是真的想要做一个所有人用的操作系统，所以它成了最终的操作系统"
+ts = "00:20:46.690 --> 00:20:52.250"
+
+[[pf]]
+src = "DEBAN在1993年的时候"
+dst = "Debian 在 1993 年的时候"
+ts = "00:20:53.250 --> 00:20:58.220"
+
+[[pf]]
+src = "DEVAN在1993年的时候就有了 他就想要做一个LINUX上的软件发行包DISCORE"
+dst = "Debian 在 1993 年的时候就有了，他就想要做一个 Linux 上的软件发行包 distro"
+ts = "00:21:07.420 --> 00:21:14.610"
+
+[[pf]]
+src = "e max"
+dst = "Emacs"
+ts = "00:21:22.240 --> 00:21:22.960"
+
+[[pf]]
+src = "可能会用APD"
+dst = "可能会用 `apt`"
+ts = "00:21:57.809 --> 00:22:00.689"
+
+[[pf]]
+src = "它是议案在1993年呃发起的"
+dst = "它是 Ian 在 1993 年发起的"
+ts = "00:22:10.209 --> 00:22:13.989"
+
+[[pf]]
+src = "DEBORAH和YN连起来的一个DEBAN"
+dst = "Debra 和 Ian 连起来的 Debian"
+ts = "00:22:20.500 --> 00:22:23.520"
+
+[[pf]]
+src = "最早的几个disco之一"
+dst = "最早的几个 distro 之一"
+ts = "00:22:41.780 --> 00:22:44.440"
+
+[[pf]]
+src = "被乌邦图这样的系统"
+dst = "被 Ubuntu 这样的系统"
+ts = "00:22:51.980 --> 00:22:55.820"
+
+[[pf]]
+src = "我我这个应该就是deb 我这台机器应该就是啊就是对半"
+dst = "我这台机器应该就是 Debian"
+ts = "00:22:58.780 --> 00:23:03.200"
+
+[[pf]]
+src = "一个道的呃 金字塔"
+dst = "一个倒的金字塔"
+ts = "00:23:26.750 --> 00:23:30.990"
+
+[[pf]]
+src = "格努还想要有 比如说GNO"
+dst = "GNU 还想要有，比如说 GNU Hurd"
+ts = "00:23:40.080 --> 00:23:43.210"
+
+[[pf]]
+src = "最早就说还可以LINUX 这是可以替换的 早期的时候LINUX和LINUX是可以替换的 LINUX在LINUX上面编译的类似内核是在LINUX上编译的"
+dst = "最早的时候还可以用 Minix，这是可以替换的——早期的时候 Linux 和 Minix 是可以替换的，Linux 是在 Minix 上面编译的，Linux 内核是在 Minix 上编译的"
+ts = "00:23:44.950 --> 00:23:54.960"
+
+[[pf]]
+src = "这个YOUTUS对吧 比如说IMAX啊 这个CORE utus啊"
+dst = "utils——比如说 Emacs、`coreutils`"
+ts = "00:24:03.420 --> 00:24:07.540"
+
+[[pf]]
+src = "1993年的时候有了DEBAN 1995年的时候有了party"
+dst = "1993 年的时候有了 Debian，1995 年的时候有了 Apache"
+ts = "00:24:12.400 --> 00:24:16.820"
+
+[[pf]]
+src = "Rob macquo 在UIUIUC呃 就就写了一个叫HEBD的程序"
+dst = "Rob McCool 在 UIUC 写了一个叫 `httpd` 的程序"
+ts = "00:24:44.560 --> 00:24:51.250"
+
+[[pf]]
+src = "AHP是个很简单的"
+dst = "HTTP 是个很简单的协议"
+ts = "00:24:55.249 --> 00:24:56.729"
+
+[[pf]]
+src = "HT v d的需求很大"
+dst = "`httpd` 的需求很大"
+ts = "00:25:24.070 --> 00:25:27.710"
+
+[[pf]]
+src = "做一个HTPD呢"
+dst = "做一个 `httpd` 呢"
+ts = "00:25:34.170 --> 00:25:37.310"
+
+[[pf]]
+src = "它叫push h g p d"
+dst = "它叫 Apache `httpd`"
+ts = "00:25:40.060 --> 00:25:41.760"
+
+[[pf]]
+src = "就那个时候HTP1.3了"
+dst = "到那个时候 `httpd` 1.3 了"
+ts = "00:25:44.900 --> 00:25:47.000"
+
+[[pf]]
+src = "啊party的项目"
+dst = "Apache 的项目"
+ts = "00:26:16.770 --> 00:26:18.790"
+
+[[pf]]
+src = "h p server和tom cat"
+dst = "HTTP Server 和 Tomcat"
+ts = "00:26:55.360 --> 00:26:57.280"
+
+[[pf]]
+src = "web的前NHTTP的服务器"
+dst = "Web 的前端 HTTP 服务器"
+ts = "00:27:05.550 --> 00:27:09.470"
+
+[[pf]]
+src = "jajava server配置的容器"
+dst = "JavaServer Pages 的容器"
+ts = "00:27:10.470 --> 00:27:14.520"
+
+[[pf]]
+src = "包括了呃一个comments"
+dst = "包括 Commons"
+ts = "00:27:24.310 --> 00:27:28.220"
+
+[[pf]]
+src = "log four j日志 就当时log four j爆发漏洞的时候"
+dst = "Log4j 日志——当时 Log4j 爆发漏洞的时候"
+ts = "00:27:35.300 --> 00:27:41.160"
+
+[[pf]]
+src = "party的呃"
+dst = "Apache"
+ts = "00:27:55.830 --> 00:27:57.270"
+
+[[pf]]
+src = "包括哈杜甫spark flink storm"
+dst = "包括 Hadoop、Spark、Flink、Storm"
+ts = "00:28:02.330 --> 00:28:06.370"
+
+[[pf]]
+src = "关于party这个这个这个名字呃 官方说法是取自北美原住民的帕奇部落 常备传的 对apache server"
+dst = "关于 Apache 这个名字，官方说法是取自北美原住民的阿帕奇部落，常被传的——对，“a patchy server”"
+ts = "00:28:12.760 --> 00:28:22.080"
+
+[[pf]]
+src = "这是1995年的帕奇"
+dst = "这是 1995 年的 Apache"
+ts = "00:28:33.460 --> 00:28:34.640"
+
+[[pf]]
+src = "比如说啊MOZA"
+dst = "比如说 Mozilla"
+ts = "00:28:41.250 --> 00:28:44.500"
+
+[[pf]]
+src = "HML的DOM"
+dst = "HTML 的 DOM"
+ts = "00:29:39.099 --> 00:29:41.019"
+
+[[pf]]
+src = "开源就是这样1.1.1点的"
+dst = "开源就是这样一点一点地"
+ts = "00:29:50.320 --> 00:29:52.920"
+
+[[pf]]
+src = "long cha或long grah"
+dst = "LangChain 或 LangGraph"
+ts = "00:30:10.590 --> 00:30:12.179"
+
+[[pf]]
+src = "MOZAFIREFOX"
+dst = "Mozilla Firefox"
+ts = "00:30:16.699 --> 00:30:19.950"
+
+[[pf]]
+src = "或者是PARI"
+dst = "或者是 Apache"
+ts = "00:30:23.820 --> 00:30:26.660"
+
+[[pf]]
+src = "所有的工具都是freed"
+dst = "所有的工具都是 free 的"
+ts = "00:31:07.699 --> 00:31:11.220"
+
+[[pf]]
+src = "program program m m就创办了YCOMBINATOR"
+dst = "Paul Graham 就创办了 Y Combinator"
+ts = "00:31:31.260 --> 00:31:34.580"
+
+[[pf]]
+src = "兰姆达calculus is的YCOMBOR"
+dst = "lambda calculus 里的 Y Combinator"
+ts = "00:31:55.550 --> 00:31:58.650"
+
+[[pf]]
+src = "y comin down"
+dst = "Y Combinator"
+ts = "00:32:00.810 --> 00:32:03.050"
+
+[[pf]]
+src = "PROGRAHAM"
+dst = "Paul Graham"
+ts = "00:32:07.960 --> 00:32:09.160"
+
+[[pf]]
+src = "wire combinator"
+dst = "Y Combinator"
+ts = "00:32:12.410 --> 00:32:15.570"
+
+[[pf]]
+src = "by combinator"
+dst = "Y Combinator"
+ts = "00:32:19.190 --> 00:32:21.150"
+
+[[pf]]
+src = "教一个bug report"
+dst = "交一个 bug report"
+ts = "00:33:47.860 --> 00:33:49.630"
+
+[[pf]]
+src = "教BARGACOD"
+dst = "交 bug report"
+ts = "00:33:56.170 --> 00:33:58.570"
+
+[[pf]]
+src = "A阵子"
+dst = "Agent"
+ts = "00:34:06.230 --> 00:34:08.110"
+
+[[pf]]
+src = "剖一个"
+dst = "pull 一个"
+ts = "00:34:20.279 --> 00:34:23.199"
+
+[[pf]]
+src = "破request"
+dst = "pull request"
+ts = "00:34:24.559 --> 00:34:26.839"
+
+[[pf]]
+src = "A a i s log"
+dst = "AI Slop"
+ts = "00:34:30.660 --> 00:34:31.540"
+
+[[pf]]
+src = "先前2026年"
+dst = "现在 2026 年"
+ts = "00:34:46.000 --> 00:34:47.320"
+
+[[pf]]
+src = "即可就像那个LINUX本人"
+dst = "极客，就像 Linus 本人"
+ts = "00:36:01.610 --> 00:36:05.240"
+
+[[pf]]
+src = "踩都不想踩"
+dst = "睬都不想睬"
+ts = "00:36:21.640 --> 00:36:22.960"
+
+[[pf]]
+src = "加一个bug report"
+dst = "交一个 bug report"
+ts = "00:36:22.960 --> 00:36:25.040"
+
+[[pf]]
+src = "ph student"
+dst = "PhD student"
+ts = "00:36:30.520 --> 00:36:33.610"
+
+[[pf]]
+src = "GC的社区"
+dst = "GCC 的社区"
+ts = "00:36:33.610 --> 00:36:36.880"
+
+[[pf]]
+src = "cc是怎么工作的"
+dst = "GCC 是怎么工作的"
+ts = "00:36:59.340 --> 00:37:01.100"
+
+[[pf]]
+src = "make fire"
+dst = "Makefile"
+ts = "00:37:01.100 --> 00:37:02.620"
+
+[[pf]]
+src = "script的at script杠script"
+dst = "`<script>`、`</script>`"
+ts = "00:37:16.940 --> 00:37:24.630"
+
+[[pf]]
+src = "杰克也"
+dst = "jQuery"
+ts = "00:39:12.260 --> 00:39:14.760"
+
+[[pf]]
+src = "HTM"
+dst = "HTML"
+ts = "00:39:57.250 --> 00:39:59.650"
+
+[[pf]]
+src = "head"
+dst = "hide"
+ts = "00:40:01.170 --> 00:40:05.380"
+
+[[pf]]
+src = "JASCRI"
+dst = "JavaScript"
+ts = "00:40:11.760 --> 00:40:13.200"
+
+[[pf]]
+src = "兰姆达"
+dst = "lambda"
+ts = "00:40:13.200 --> 00:40:15.100"
+
+[[pf]]
+src = "dollar的点AJS"
+dst = "`$.ajax`"
+ts = "00:40:32.260 --> 00:40:35.970"
+
+[[pf]]
+src = "DOA点AJAX"
+dst = "`$.ajax`"
+ts = "00:40:39.170 --> 00:40:41.270"
+
+[[pf]]
+src = "芬兰的布局"
+dst = "分栏的布局"
+ts = "00:41:26.939 --> 00:41:28.819"
+
+[[pf]]
+src = "芬兰的这个格式bootstrap"
+dst = "分栏的这个格式 Bootstrap"
+ts = "00:41:50.320 --> 00:41:54.980"
+
+[[pf]]
+src = "马克达库"
+dst = "Markdown 库"
+ts = "00:42:44.509 --> 00:42:46.469"
+
+[[pf]]
+src = "又站在那 然后不得名字也站在"
+dst = "又占在那，名字也占在那"
+ts = "00:42:53.220 --> 00:42:55.450"
+
+[[pf]]
+src = "view"
+dst = "Vue"
+ts = "00:43:44.350 --> 00:43:46.650"
+
+[[pf]]
+src = "freed"
+dst = "free 的"
+ts = "00:44:10.490 --> 00:44:12.660"
+
+[[pf]]
+src = "freed"
+dst = "free 的"
+ts = "00:44:15.240 --> 00:44:16.040"
+
+[[pf]]
+src = "ID"
+dst = "IDE"
+ts = "00:44:18.160 --> 00:44:19.780"
+
+[[pf]]
+src = "超系统"
+dst = "操作系统"
+ts = "00:44:48.680 --> 00:44:51.060"
+
+[[pf]]
+src = "my系统"
+dst = "milestone"
+ts = "00:45:07.890 --> 00:45:09.550"
+
+[[pf]]
+src = "K他们 他们上面贡献这个slop嗯 slab code"
+dst = "GitHub 上面贡献这个 slop code"
+ts = "00:46:30.300 --> 00:46:36.770"
+
+[[pf]]
+src = "DEBAN"
+dst = "Debian"
+ts = "00:46:59.970 --> 00:47:03.410"
+
+[[pf]]
+src = "unstable stable的状态"
+dst = "unstable 的状态"
+ts = "00:47:12.480 --> 00:47:14.780"
+
+[[pf]]
+src = "on savers"
+dst = "unstable"
+ts = "00:47:14.780 --> 00:47:16.960"
+
+[[pf]]
+src = "copy left gp L good no public license"
+dst = "copyleft，GPL，GNU Public License"
+ts = "00:48:12.900 --> 00:48:19.670"
+
+[[pf]]
+src = "扣的"
+dst = "code"
+ts = "00:48:39.930 --> 00:48:44.175"
+
+[[pf]]
+src = "开源的性能"
+dst = "开源的清单"
+ts = "00:49:46.150 --> 00:49:47.150"
+
+[[pf]]
+src = "GPR"
+dst = "GPL"
+ts = "00:49:53.280 --> 00:49:55.040"
+
+[[pf]]
+src = "m i it license"
+dst = "MIT license"
+ts = "00:49:56.520 --> 00:49:58.000"
+
+[[pf]]
+src = "主玩"
+dst = "主版本"
+ts = "00:50:36.460 --> 00:50:40.989"
+
+[[pf]]
+src = "你的派"
+dst = "你的 pi"
+ts = "00:51:45.330 --> 00:51:47.710"
+
+[[pf]]
+src = "平时用pad"
+dst = "平时用 pi"
+ts = "00:51:47.710 --> 00:51:48.670"
+
+[[pf]]
+src = "如果你拍update了它"
+dst = "如果你把 pi update 了"
+ts = "00:51:48.670 --> 00:51:50.150"
+
+[[pf]]
+src = "编程给agent的看了"
+dst = "变成给 Agent 看了"
+ts = "00:51:57.710 --> 00:52:01.530"
+
+[[pf]]
+src = "change glog"
+dst = "changelog"
+ts = "00:52:11.220 --> 00:52:14.759"
+
+[[pf]]
+src = "poor request"
+dst = "pull request"
+ts = "00:52:27.350 --> 00:52:30.359"
+
+[[pf]]
+src = "PUREQUEST"
+dst = "pull request"
+ts = "00:52:33.119 --> 00:52:34.059"
+
+[[pf]]
+src = "POR request"
+dst = "pull request"
+ts = "00:52:36.790 --> 00:52:40.670"
+
+[[pf]]
+src = "一首"
+dst = "issue"
+ts = "00:53:45.690 --> 00:53:47.180"
+
+[[pf]]
+src = "医生"
+dst = "issue"
+ts = "00:54:02.460 --> 00:54:03.760"
+
+[[pf]]
+src = "POREQUEST"
+dst = "pull request"
+ts = "00:54:09.540 --> 00:54:12.570"
+
+[[pf]]
+src = "committer"
+dst = "commit"
+ts = "00:54:32.630 --> 00:54:33.670"
+
+[[pf]]
+src = "will"
+dst = "wheel"
+ts = "00:54:48.110 --> 00:54:50.850"
+
+[[pf]]
+src = "view"
+dst = "wheel"
+ts = "00:54:51.010 --> 00:54:53.150"
+
+[[pf]]
+src = "DOTAWHL"
+dst = "`.whl`"
+ts = "00:54:53.150 --> 00:54:55.850"
+
+[[pf]]
+src = "AJ"
+dst = "Agent"
+ts = "00:55:14.700 --> 00:55:19.190"
+
+[[pf]]
+src = "pandas as"
+dst = "pandas"
+ts = "00:55:56.130 --> 00:55:57.480"
+
+[[pf]]
+src = "NM派"
+dst = "NumPy"
+ts = "00:56:13.720 --> 00:56:16.560"
+
+[[pf]]
+src = "P一P503simple"
+dst = "PEP 503 simple"
+ts = "00:56:25.250 --> 00:56:28.070"
+
+[[pf]]
+src = "P现在"
+dst = "PyPI 现在"
+ts = "00:56:34.770 --> 00:56:37.610"
+
+[[pf]]
+src = "点点view点view requires view的兼容性"
+dst = "`.whl`、wheel requires、wheel 的兼容性"
+ts = "00:56:44.670 --> 00:56:49.500"
+
+[[pf]]
+src = "Pipe project 点TM"
+dst = "`pyproject.toml`"
+ts = "00:56:56.340 --> 00:56:58.840"
+
+[[pf]]
+src = "view的meta data"
+dst = "wheel 的 metadata"
+ts = "00:57:24.479 --> 00:57:26.939"
+
+[[pf]]
+src = "good heart次law"
+dst = "Goodhart's Law"
+ts = "00:58:24.340 --> 00:58:27.580"
+
+[[pf]]
+src = "SPM"
+dst = "spam"
+ts = "00:58:51.140 --> 00:58:52.940"
+
+[[pf]]
+src = "SPM"
+dst = "spam"
+ts = "00:58:52.940 --> 00:58:56.520"
+
+[[pf]]
+src = "Reward hacker"
+dst = "reward hacking"
+ts = "00:58:56.520 --> 00:58:57.460"
+
+[[pf]]
+src = "reward hacker"
+dst = "reward hacking"
+ts = "00:59:02.680 --> 00:59:05.820"
+
+[[pf]]
+src = "教patch"
+dst = "交 patch"
+ts = "00:59:30.820 --> 00:59:35.840"
+
+[[pf]]
+src = "pearl"
+dst = "Perl"
+ts = "00:59:36.980 --> 00:59:38.260"
+
+[[pf]]
+src = "打位置"
+dst = "diverge"
+ts = "01:00:30.750 --> 01:00:33.109"
+
+[[pf]]
+src = "打位置"
+dst = "diverge"
+ts = "01:00:39.789 --> 01:00:41.020"
+
+[[pf]]
+src = "打位置"
+dst = "diverge"
+ts = "01:00:41.020 --> 01:00:42.980"
+
+[[pf]]
+src = "改位置"
+dst = "diverge"
+ts = "01:00:56.009 --> 01:00:58.830"
+
+[[pf]]
+src = "DAVERGE"
+dst = "diverge"
+ts = "01:00:58.830 --> 01:00:59.970"
+
+[[pf]]
+src = "主线数"
+dst = "主线树"
+ts = "01:01:11.440 --> 01:01:15.050"
+
+[[pf]]
+src = "泡泡"
+dst = "backport"
+ts = "01:01:18.410 --> 01:01:20.810"
+
+[[pf]]
+src = "破产了"
+dst = "port 了"
+ts = "01:01:22.130 --> 01:01:24.050"
+
+[[pf]]
+src = "老是"
+dst = "老师"
+ts = "01:01:30.500 --> 01:01:34.190"
+
+[[pf]]
+src = "马到"
+dst = "码到"
+ts = "01:01:47.640 --> 01:01:48.940"
+
+[[pf]]
+src = "这个也被何进LINUX主线了"
+dst = "这个也被合进 Linux 主线了"
+ts = "01:02:17.730 --> 01:02:19.510"
+
+[[pf]]
+src = "这个e BP f compiler的bug"
+dst = "这个 eBPF compiler 的 bug"
+ts = "01:02:27.960 --> 01:02:29.940"
+
+[[pf]]
+src = "Miss optimization"
+dst = "misoptimization"
+ts = "01:02:29.940 --> 01:02:31.040"
+
+[[pf]]
+src = "当然我们在A证的帮帮助下"
+dst = "当然我们在 Agent 的帮助下"
+ts = "01:02:50.500 --> 01:02:53.940"
+
+[[pf]]
+src = "然后去贡献开开始失去这个啊"
+dst = "然后去贡献开源社区"
+ts = "01:03:13.280 --> 01:03:16.490"
+
+[[pf]]
+src = "不可大可可小"
+dst = "可大可小"
+ts = "01:03:24.970 --> 01:03:26.350"
+
+[[pf]]
+src = "你哪怕是在read里面fix一个title对吧"
+dst = "你哪怕是在 `README` 里面 fix 一个 typo"
+ts = "01:03:49.790 --> 01:03:52.520"
+
+[[pf]]
+src = "然后去找到title里面有很多title"
+dst = "去找到 typo——里面有很多 typo"
+ts = "01:03:57.960 --> 01:04:00.200"
+
+[[pf]]
+src = "然后你去教教教普request"
+dst = "然后去交 pull request"
+ts = "01:04:00.200 --> 01:04:02.920"
+
+[[pf]]
+src = "这个都是AJAJ的 读了"
+dst = "都是 Agent 读了"
+ts = "01:04:05.240 --> 01:04:06.680"
+
+[[pf]]
+src = "你你只要教过一个type"
+dst = "你只要交过一个 typo"
+ts = "01:04:18.800 --> 01:04:21.180"
+
+[[pf]]
+src = "成为meta人无奈的一个选择"
+dst = "成为 maintainer 无奈的一个选择"
+ts = "01:04:40.699 --> 01:04:44.060"
+
+[[pf]]
+src = "今天下午PR成功和平"
+dst = "今天下午 PR 成功合并"
+ts = "01:04:52.320 --> 01:04:53.880"
+
+[[pf]]
+src = "就没有人care的分支上面做一个nonsense执行"
+dst = "没有人 care 的分支上面做一个 nonsense 的事情"
+ts = "01:04:55.770 --> 01:04:58.890"
+
+[[pf]]
+src = "因为如果你不是一个主线"
+dst = "因为如果你 push 一个主线"
+ts = "01:04:59.650 --> 01:05:00.730"
+
+[[pf]]
+src = "每天那马上就会干 把你干来来喷你"
+dst = "maintainer 马上就会来喷你"
+ts = "01:05:00.730 --> 01:05:03.330"
+
+[[pf]]
+src = "那我就可以跟你VER翻"
+dst = "那我就可以跟你 verify"
+ts = "01:05:44.680 --> 01:05:45.840"
+
+[[pf]]
+src = "这些人打起来都是头头是道的"
+dst = "这些人答起来都是头头是道的"
+ts = "01:06:03.630 --> 01:06:05.230"
+
+[[pf]]
+src = "还有真正的hack"
+dst = "还有真正的 hacker"
+ts = "01:06:22.690 --> 01:06:24.170"
+
+[[pf]]
+src = "买通了这个meta之类呃"
+dst = "买通了 maintainer 之类"
+ts = "01:07:04.410 --> 01:07:07.360"
+
+[[pf]]
+src = "假设你是MANTINER"
+dst = "假设你是 maintainer"
+ts = "01:07:09.800 --> 01:07:11.100"
+
+[[pf]]
+src = "这个o s s fast的这个呃相当于FASING"
+dst = "OSS-Fuzz——相当于 fuzzing"
+ts = "01:07:55.570 --> 01:07:59.720"
+
+[[pf]]
+src = "比如说缓冲器溢出啊这种"
+dst = "比如说缓冲区溢出这种"
+ts = "01:08:05.760 --> 01:08:07.160"
+
+[[pf]]
+src = "然后他就故意让这个OSS发出会编译错误"
+dst = "他就故意让 OSS-Fuzz 编译错误"
+ts = "01:08:11.230 --> 01:08:14.530"
+
+[[pf]]
+src = "LINUX杀枪不可用"
+dst = "Linux 沙箱不可用"
+ts = "01:08:36.779 --> 01:08:37.979"
+
+[[pf]]
+src = "deb的这个呃SID上有开发者"
+dst = "Debian 的 sid 上有开发者"
+ts = "01:08:49.920 --> 01:08:56.819"
+
+[[pf]]
+src = "Collapse sam"
+dst = "collapsed"
+ts = "01:09:24.160 --> 01:09:25.620"
+
+[[pf]]
+src = "他是发现了SH登陆变慢"
+dst = "他是发现了 SSH 登录变慢"
+ts = "01:09:26.220 --> 01:09:29.600"
+
+[[pf]]
+src = "被开发者PROFI了"
+dst = "被开发者 profile 了"
+ts = "01:09:46.290 --> 01:09:47.690"
+
+[[pf]]
+src = "差一点污染的包已经进了deband testing unstable了"
+dst = "差一点，污染的包已经进了 Debian testing、unstable 了"
+ts = "01:09:56.570 --> 01:09:59.630"
+
+[[pf]]
+src = "要给所有的像这个共产主义世界添砖加瓦的人 也足够的敬意"
+dst = "要给所有向这个共产主义世界添砖加瓦的人以足够的敬意"
+ts = "01:10:27.890 --> 01:10:36.970"
+
+[[pf]]
+src = "你是一个pg student"
+dst = "你是一个 PhD student"
+ts = "01:10:47.650 --> 01:10:48.850"
+
+[[pf]]
+src = "然后你你有一个主页"
+dst = "有一个主业"
+ts = "01:10:48.850 --> 01:10:50.110"
+
+[[pf]]
+src = "外面的人也同时受了异对吧"
+dst = "外面的人也同时受了益"
+ts = "01:11:48.979 --> 01:11:51.480"
+
+[[pf]]
+src = "open oia这样的这个社区"
+dst = "openEuler 这样的社区"
+ts = "01:12:26.859 --> 01:12:28.870"
+
+[[pf]]
+src = "我这三三个很大的很大的生态操系统 前端后端"
+dst = "这三个很大的生态——操作系统、前端、后端"
+ts = "01:12:35.370 --> 01:12:43.850"
+
+[[pf]]
+src = "然后在上面它可以闭园"
+dst = "然后在上面它可以闭源"
+ts = "01:12:50.770 --> 01:12:52.910"
+
+[[pf]]
+src = "这个a o s p android open source"
+dst = "AOSP，Android Open Source"
+ts = "01:12:56.970 --> 01:13:01.000"
+
+[[pf]]
+src = "刷了open s a o s p的手机"
+dst = "刷了 AOSP 的手机"
+ts = "01:13:12.340 --> 01:13:15.240"
+
+[[pf]]
+src = "比如说我就可以发4FFETCH Fast passion"
+dst = "比如说我就可以运行 `fastfetch`"
+ts = "01:14:54.900 --> 01:15:00.420"
+
+[[pf]]
+src = "阿玛总是靠它挣钱的"
+dst = "Amazon 是靠它挣钱的"
+ts = "01:15:26.809 --> 01:15:28.709"
+
+[[pf]]
+src = "很典型的一个在LINUX上面长出的一个闭源意义"
+dst = "很典型的一个在 Linux 上面长出的闭源应用"
+ts = "01:15:29.789 --> 01:15:32.769"
+
+[[pf]]
+src = "他所有的这个java的架包里面的classifier 全部都DECOMPI"
+dst = "它所有的 Java 的 JAR 包里面的 class file 全部都 decompile"
+ts = "01:15:45.110 --> 01:15:48.790"
+
+[[pf]]
+src = "就他做的从代码里面拔出来的"
+dst = "从代码里面扒出来"
+ts = "01:16:16.690 --> 01:16:18.490"
+
+[[pf]]
+src = "以5.116.2.1为版本"
+dst = "以 5.16.2.1 为版本"
+ts = "01:16:28.350 --> 01:16:31.270"
+
+[[pf]]
+src = "各种各样的世界对吧"
+dst = "各种各样的细节"
+ts = "01:16:35.630 --> 01:16:37.810"
+
+[[pf]]
+src = "然后OOB开箱引导"
+dst = "然后 OOBE 开箱引导"
+ts = "01:16:43.860 --> 01:16:46.320"
+
+[[pf]]
+src = "给我一个SUBBENT"
+dst = "给我一个 subagent"
+ts = "01:17:50.150 --> 01:17:51.530"
+
+[[pf]]
+src = "我们有intent的spec和implication gap"
+dst = "我们有 intent、spec 和 implementation gap"
+ts = "01:18:05.060 --> 01:18:07.300"
+
+[[pf]]
+src = "反正我知道GTA的直播里面是不能涉及警察的"
+dst = "反正我知道 GTA 的直播里面是不能射击警察的"
+ts = "01:20:25.400 --> 01:20:28.420"
+
+[[pf]]
+src = "看一下两个人的体验"
+dst = "看一下两者的体验"
+ts = "01:21:20.099 --> 01:21:22.239"
+
+[[pf]]
+src = "一个天文数字权"
+dst = "一个天文数字"
+ts = "01:21:56.250 --> 01:21:57.450"
+
+[[pf]]
+src = "你你只要有几个重置卡"
+dst = "你只要有几个充值卡"
+ts = "01:22:01.010 --> 01:22:03.250"
+
+[[pf]]
+src = "对就在上周刚刚比完的nip的比赛呃"
+dst = "就在上周刚刚比完的 NOIP 比赛"
+ts = "01:22:26.650 --> 01:22:30.340"
+
+[[pf]]
+src = "我做了一个这个叫vescoding lab"
+dst = "我做了一个叫 Vibe Coding Lab 的东西"
+ts = "01:23:23.880 --> 01:23:27.260"
+
+[[pf]]
+src = "那那我就干脆就web code一下这个DP c harness呃"
+dst = "那我就干脆 vibe code 一下这个 DeepSeek harness"
+ts = "01:23:34.260 --> 01:23:40.080"
+
+[[pf]]
+src = "然后这EXE里面有两个APIXE"
+dst = "这个 .exe 里面有两个 API key"
+ts = "01:23:59.700 --> 01:24:01.460"
+
+[[pf]]
+src = "一个是deep pick的"
+dst = "一个是 DeepSeek 的"
+ts = "01:24:01.460 --> 01:24:02.500"
+
+[[pf]]
+src = "还有一个是c file c fire dave的啊"
+dst = "还有一个是 Seafile，Seafile DAV 的"
+ts = "01:24:03.560 --> 01:24:08.419"
+
+[[pf]]
+src = "然后这个CFI连到哪呢"
+dst = "然后这个 Seafile 连到哪呢"
+ts = "01:24:09.319 --> 01:24:10.959"
+
+[[pf]]
+src = "连到box点N6.16点CN"
+dst = "连到 box.nju.edu.cn"
+ts = "01:24:15.730 --> 01:24:18.960"
+
+[[pf]]
+src = "这是这是在deep sick harness上面做的"
+dst = "这是在 DeepSeek harness 上面做的"
+ts = "01:25:07.090 --> 01:25:09.610"
+
+[[pf]]
+src = "我可以让这个GP给我建一个学校的模型对吧"
+dst = "我可以让这个 GPT 给我建一个学校的模型"
+ts = "01:25:31.770 --> 01:25:35.569"
+
+[[pf]]
+src = "不管是MINECRAFT的那种walk cyle"
+dst = "不管是 Minecraft 的那种 voxel"
+ts = "01:25:35.569 --> 01:25:37.129"
+
+[[pf]]
+src = "然后然后我就一句话说帅"
+dst = "然后我就一句话说"
+ts = "01:25:38.809 --> 01:25:41.329"
+
+[[pf]]
+src = "这个这个啊WEBFI呃"
+dst = "叫 VibeFab"
+ts = "01:25:56.300 --> 01:25:59.660"
+
+[[pf]]
+src = "是深刻"
+dst = "真是神课"
+ts = "01:26:01.840 --> 01:26:02.380"
+
+[[pf]]
+src = "how to make almost3点形"
+dst = "How to Make (Almost) Anything"
+ts = "01:26:02.380 --> 01:26:03.420"
+
+[[pf]]
+src = "所以我觉得就是呃这里有一个better ter lesson 这里有一个better ter lesson"
+dst = "所以我这里有一个 Bitter Lesson"
+ts = "01:26:50.840 --> 01:26:57.289"
+
+[[pf]]
+src = "就那个时候chat gp真的很傻很好玩"
+dst = "那个时候 ChatGPT 真的很傻、很好玩"
+ts = "01:27:25.840 --> 01:27:29.320"
+
+[[pf]]
+src = "然后你现在你可以在A证的帮助下打"
+dst = "现在你可以在 Agent 的帮助下打"
+ts = "01:28:21.010 --> 01:28:22.970"
+
+[[pf]]
+src = "比如说一个墨水瓶啊 什么可以用它来显卡"
+dst = "比如说一个墨水屏什么的，可以用它来写卡"
+ts = "01:28:33.210 --> 01:28:35.050"
+
+[[pf]]
+src = "这PPT做的也不错"
+dst = "这 PCB 做得也不错"
+ts = "01:28:42.230 --> 01:28:43.290"
+
+[[pf]]
+src = "然后所有的螺丝等等也都是标准键"
+dst = "然后所有的螺丝等等也都是标准件"
+ts = "01:29:16.840 --> 01:29:18.820"
+
+[[pf]]
+src = "我们要走客户才提需求"
+dst = "我们要由客户来提需求"
+ts = "01:30:19.830 --> 01:30:22.090"
+
+[[pf]]
+src = "然后阿姆on这样他就可以采购更好的对吧"
+dst = "然后 Amazon 这样就可以采购更好的"
+ts = "01:33:26.740 --> 01:33:29.710"
+
+[[pf]]
+src = "就这个你能用A证的做任何事情"
+dst = "你能用 Agent 做任何事情"
+ts = "01:33:57.720 --> 01:34:00.920"
+
+[[pf]]
+src = "它的起点可能就是在RICHARDSTMAN"
+dst = "它的起点可能就是在 Richard Stallman"
+ts = "01:34:00.920 --> 01:34:05.180"
+
+[[pf]]
+src = "有雷阵以更是人人都可以做开发者"
+dst = "有了 Agent 以后，更是人人都可以做开发者"
+ts = "01:34:47.850 --> 01:34:50.010"
+
+[[pf]]
+src = "我就就会来3D打印 我们玩过没有对吧"
+dst = "我就会问：“3D 打印玩过没有？”"
+ts = "01:35:07.470 --> 01:35:10.710"
