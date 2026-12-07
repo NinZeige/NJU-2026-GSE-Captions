@@ -1,4 +1,6 @@
-# 第十五讲初稿校对：仅记录有歧义的识别更正，常规去重、标点、人称修正不记。
+# 第十五讲校对及讲义复查：仅记录有歧义的识别更正，常规去重、标点、人称修正不记。
+# 复查：https://jyywiki.cn/GSE/2026/lect15.md
+# 投影片：https://jyywiki.cn/GSE/2026/slides15.html
 
 [[pf]]
 src = "我觉得就entropy的"
@@ -1095,6 +1097,12 @@ src = "刷了open s a o s p的手机"
 dst = "刷了 AOSP 的手机"
 ts = "01:13:12.340 --> 01:13:15.240"
 
+# 对照投影片第 23 页 Kindle 实拍 fastfetch 截图（OS: Alpine Linux v3.22, Shell: bash 5.2.37）核实。
+[[pf]]
+src = "这是一个IPAD的bash呃"
+dst = "这是一个 Alpine 的 `bash`"
+ts = "01:14:49.910 --> 01:14:51.760"
+
 [[pf]]
 src = "比如说我就可以发4FFETCH Fast passion"
 dst = "比如说我就可以运行 `fastfetch`"
@@ -1170,14 +1178,16 @@ src = "对就在上周刚刚比完的nip的比赛呃"
 dst = "就在上周刚刚比完的 NOIP 比赛"
 ts = "01:22:26.650 --> 01:22:30.340"
 
+# 对照官方讲义及投影片第 26 页截图（Wish Coding Lab）核实。
 [[pf]]
 src = "我做了一个这个叫vescoding lab"
-dst = "我做了一个叫 Vibe Coding Lab 的东西"
+dst = "我做了一个叫 Wish Coding Lab 的东西"
 ts = "01:23:23.880 --> 01:23:27.260"
 
+# 统一项目名为 DeepSeek Harness。
 [[pf]]
 src = "那那我就干脆就web code一下这个DP c harness呃"
-dst = "那我就干脆 vibe code 一下这个 DeepSeek harness"
+dst = "那我就干脆 vibe code 一下这个 DeepSeek Harness"
 ts = "01:23:34.260 --> 01:23:40.080"
 
 [[pf]]
@@ -1205,9 +1215,10 @@ src = "连到box点N6.16点CN"
 dst = "连到 box.nju.edu.cn"
 ts = "01:24:15.730 --> 01:24:18.960"
 
+# 统一项目名为 DeepSeek Harness。
 [[pf]]
 src = "这是这是在deep sick harness上面做的"
-dst = "这是在 DeepSeek harness 上面做的"
+dst = "这是在 DeepSeek Harness 上面做的"
 ts = "01:25:07.090 --> 01:25:09.610"
 
 [[pf]]
@@ -1225,9 +1236,10 @@ src = "然后然后我就一句话说帅"
 dst = "然后我就一句话说"
 ts = "01:25:38.809 --> 01:25:41.329"
 
+# 对照官方讲义及投影片第 27 页（Vibe Fab）核实。
 [[pf]]
 src = "这个这个啊WEBFI呃"
-dst = "叫 VibeFab"
+dst = "叫 Vibe Fab"
 ts = "01:25:56.300 --> 01:25:59.660"
 
 [[pf]]
@@ -1274,6 +1286,12 @@ ts = "01:29:16.840 --> 01:29:18.820"
 src = "我们要走客户才提需求"
 dst = "我们要由客户来提需求"
 ts = "01:30:19.830 --> 01:30:22.090"
+
+# 对照官方讲义及投影片第 23 页（Lab126 Zelda）核实。
+[[pf]]
+src = "他有他那个叫lab126ZODA 这这这款叫ZODA嗯"
+dst = "它有那个叫 Lab126 Zelda——这款叫 Zelda"
+ts = "01:31:32.950 --> 01:31:38.780"
 
 [[pf]]
 src = "然后阿姆on这样他就可以采购更好的对吧"
